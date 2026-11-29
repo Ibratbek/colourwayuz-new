@@ -9,6 +9,8 @@ const security = [
 ];
 
 const nextConfig: NextConfig = {
+  // `next dev` пишет в свою папку: иначе `npm run preview`/`build` во время работы dev-сервера ломает его (ENOENT … page.js)
+  distDir: process.env.NODE_ENV === 'development' ? '.next-dev' : '.next',
   // адреса страниц услуг из data.common.js заканчиваются на «/»
   trailingSlash: true,
   poweredByHeader: false,
@@ -19,7 +21,7 @@ const nextConfig: NextConfig = {
       {source: '/img/:path*', headers: [{key: 'Cache-Control', value: 'public, max-age=2592000'}]},
       {source: '/fonts/:path*', headers: [{key: 'Cache-Control', value: 'public, max-age=31536000, immutable'}]},
       // тестовые адреса (*.workers.dev, localhost) закрыты от поисковиков
-      {source: '/:path*', missing: [{type: 'host', value: 'colourway.uz'}], headers: [{key: 'X-Robots-Tag', value: 'noindex, nofollow'}]}
+      {source: '/:path*', missing: [{type: 'host', value: '(www\\.)?colourway\\.uz'}], headers: [{key: 'X-Robots-Tag', value: 'noindex, nofollow'}]}
     ];
   }
 };

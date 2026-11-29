@@ -15,7 +15,8 @@ type Ctx = {waitUntil(p: Promise<unknown>): void};
 export async function leadContext(): Promise<{env: LeadEnv; ctx?: Ctx}> {
   try {
     const {env, ctx} = await getCloudflareContext({async: true});
-    return {env: env as unknown as LeadEnv, ctx: ctx as unknown as Ctx};
+    // при `next start` вне Cloudflare секретов в env нет — берём их из переменных окружения
+    return {env: {...(process.env as LeadEnv), ...(env as unknown as LeadEnv)}, ctx: ctx as unknown as Ctx};
   } catch {
     return {env: process.env as LeadEnv};
   }
