@@ -1,0 +1,15 @@
+// Секреты не храните в этом файле — задайте их командами:
+//   npx wrangler secret put TELEGRAM_BOT_TOKEN
+//   npx wrangler secret put TELEGRAM_CHAT_ID
+// Необязательно: TELEGRAM_FEEDBACK_CHAT_ID, TELEGRAM_WEBHOOK_SECRET, CRMLINE_FORM_SLUG ("" — выключить crmline)
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "colourway-site",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {"directory": ".open-next/assets", "binding": "ASSETS"},
+  "observability": {"enabled": true}
+  // Необязательно: общий антиспам и защита от повторов для всех копий Worker
+  // ,"kv_namespaces": [{"binding": "LEADS_KV", "id": "<id из npx wrangler kv namespace create LEADS_KV>"}]
+}

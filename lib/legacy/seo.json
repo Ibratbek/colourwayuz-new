@@ -1,0 +1,269 @@
+{
+ "langs": {
+  "ru": {
+   "pages": {
+    "/": {
+     "title": "Colour Way Design — вывески, мебель, POSM и печать в Ташкенте",
+     "description": "Рекламное производство полного цикла в Ташкенте более 12 лет: световые вывески и объёмные буквы, мебель и торговое оборудование, POSM, печать, оформление объектов. Свой цех, 3D-визуализация, монтаж."
+    },
+    "/raboty/": {
+     "title": "Работы — Colour Way Design",
+     "description": "Фасады, точки продаж, офисы и транспорт. Нажмите на работу, чтобы рассмотреть и заказать похожую."
+    },
+    "/o-nas/": {
+     "title": "О компании Colour Way Design — рекламное производство в Ташкенте",
+     "description": "Рекламно-производственная компания из Ташкента. С 2015 года делаем вывески, конструкции и оформление, которые меняют облик города и помогают брендам быть заметнее."
+    },
+    "/zakaz/": {
+     "title": "Расчёт стоимости и макет онлайн — Colour Way Design",
+     "description": "Выберите изделие, задайте размер и соберите эскиз. Предварительная стоимость считается сразу, а материалы и точную цену менеджер согласует после заявки."
+    },
+    "/zhaloby/": {
+     "title": "Жалобы и предложения — Colour Way Design",
+     "description": "Напишите, если что-то пошло не так или есть идея, как нам работать лучше. Можно анонимно."
+    },
+    "/privacy/": {
+     "title": "Обработка данных — Colour Way Design",
+     "description": "Рекламное производство полного цикла в Ташкенте более 12 лет: световые вывески и объёмные буквы, мебель и торговое оборудование, POSM, печать, оформление объектов. Свой цех, 3D-визуализация, монтаж."
+    },
+    "/vyveski-i-obemnye-bukvy/": {
+     "title": "Вывески и объёмные буквы в Ташкенте — Colour Way Design",
+     "description": "Разрабатываем дизайн-концепцию с учётом фасада, показываем 3D-визуализацию, изготавливаем на своём производстве и монтируем."
+    },
+    "/mebel-i-torgovoe-oborudovanie/": {
+     "title": "Мебель для бизнеса и торговое оборудование — Colour Way Design",
+     "description": "Стойки ресепшн, мягкая мебель, стеллажи и витрины для офисов, клиник, магазинов и шоурумов — в цветах вашего бренда."
+    },
+    "/kryshnye-konstrukcii/": {
+     "title": "Крышные конструкции под ключ — Colour Way Design",
+     "description": "Предпроектное обследование, проектирование, производство и монтаж крышных установок с ночной подсветкой."
+    },
+    "/stely-i-pilony/": {
+     "title": "Стелы и пилоны на заказ — Colour Way Design",
+     "description": "Проектируем стелу под ваш объект и фирменный стиль, показываем 3D-визуализацию, изготавливаем и монтируем."
+    },
+    "/vystavochnye-stendy/": {
+     "title": "Выставочные стенды — Colour Way Design",
+     "description": "Мобильные, модульные и индивидуальные стенды: проектирование, производство, графика и монтаж."
+    },
+    "/posm-i-reklamnye-stojki/": {
+     "title": "POSM и рекламные стойки — Colour Way Design",
+     "description": "Разрабатываем конструкцию, согласуем 3D-визуализацию и производим партию. Работали с Coca-Cola, Mountain Dew, «Доширак»."
+    },
+    "/oformlenie-obektov/": {
+     "title": "Оформление объектов под ключ — Colour Way Design",
+     "description": "Вывески, фасады и витрины, интерьерная навигация, POSM, стенды и мебель — в одном стиле, с одним менеджером."
+    },
+    "/shirokoformatnaya-pechat/": {
+     "title": "Широкоформатная печать и брендирование транспорта — Colour Way Design",
+     "description": "Баннеры, плёнка, интерьерная печать и брендирование автомобилей. Подготовим макет, напечатаем и смонтируем."
+    },
+    "/uf-pechat/": {
+     "title": "УФ-печать и сувенирная продукция — Colour Way Design",
+     "description": "Награды, таблички и брендированные изделия — от макета до тиража."
+    },
+    "/poligrafiya/": {
+     "title": "Полиграфия в Ташкенте — Colour Way Design",
+     "description": "Визитки, буклеты, каталоги, календари, папки, наклейки и меню — от макета до тиража."
+    },
+    "/tablichki-i-navigaciya/": {
+     "title": "Таблички и навигация на заказ — Colour Way Design",
+     "description": "Офисные и дверные таблички, пиктограммы, адресные знаки, подвесные вывески и уличные указатели — в фирменном стиле и под ваш интерьер."
+    }
+   },
+   "heroAlt": "Световая вывеска Bovard на фасаде ночью — работа Colour Way"
+  },
+  "uz": {
+   "pages": {
+    "/": {
+     "title": "Colour Way Design — Toshkentda lavhalar, mebel, POSM va bosma",
+     "description": "12 yildan ortiq Toshkentda toʻliq siklli reklama ishlab chiqarish: yorugʻlik lavhalari va hajmli harflar, mebel va savdo jihozlari, POSM, bosma, obyektlarni bezash. Oʻz sexi, 3D vizualizatsiya, montaj."
+    },
+    "/raboty/": {
+     "title": "Ishlar — Colour Way Design",
+     "description": "Fasadlar, savdo nuqtalari, ofislar va transport. Ishni ochib koʻring va shunga oʻxshashini buyurtma qiling."
+    },
+    "/o-nas/": {
+     "title": "Colour Way Design haqida — Toshkentda reklama ishlab chiqarish",
+     "description": "Toshkentdagi reklama-ishlab chiqarish kompaniyasi. 2015-yildan buyon shahar qiyofasini oʻzgartiradigan va brendlarni koʻzga tashlanadigan qiladigan lavhalar, konstruksiyalar va bezaklar yaratamiz."
+    },
+    "/zakaz/": {
+     "title": "Narxni hisoblash va onlayn maket — Colour Way Design",
+     "description": "Mahsulotni tanlang, oʻlchamini kiriting va eskiz chizing. Taxminiy narx darhol koʻrinadi, materiallar va aniq narxni menejer arizadan keyin kelishib oladi."
+    },
+    "/zhaloby/": {
+     "title": "Shikoyat va takliflar — Colour Way Design",
+     "description": "Biror narsa noto‘g‘ri bo‘lgan bo‘lsa yoki ishimizni yaxshilash bo‘yicha g‘oyangiz bo‘lsa, yozing. Anonim yozish mumkin."
+    },
+    "/privacy/": {
+     "title": "Maʼlumotlarni qayta ishlash — Colour Way Design",
+     "description": "12 yildan ortiq Toshkentda toʻliq siklli reklama ishlab chiqarish: yorugʻlik lavhalari va hajmli harflar, mebel va savdo jihozlari, POSM, bosma, obyektlarni bezash. Oʻz sexi, 3D vizualizatsiya, montaj."
+    },
+    "/vyveski-i-obemnye-bukvy/": {
+     "title": "Toshkentda lavhalar va hajmli harflar — Colour Way Design",
+     "description": "Fasadingizni hisobga olgan holda dizayn-konsepsiya ishlab chiqamiz, 3D vizualizatsiyani koʻrsatamiz, oʻz ishlab chiqarishimizda tayyorlaymiz va oʻrnatamiz."
+    },
+    "/mebel-i-torgovoe-oborudovanie/": {
+     "title": "Biznes uchun mebel va savdo jihozlari — Colour Way Design",
+     "description": "Ofislar, klinikalar, doʻkonlar va shourumlar uchun resepshn, yumshoq mebel, stellajlar va vitrinalar — brendingiz ranglarida."
+    },
+    "/kryshnye-konstrukcii/": {
+     "title": "Tom konstruksiyalari kalit topshirish — Colour Way Design",
+     "description": "Loyihadan oldingi tekshiruv, loyihalash, ishlab chiqarish va tungi yoritgichli tom qurilmalarini montaj qilish."
+    },
+    "/stely-i-pilony/": {
+     "title": "Buyurtma asosida stela va pilonlar — Colour Way Design",
+     "description": "Obyektingiz va korporativ uslubingizga mos stela loyihalaymiz, 3D koʻrsatamiz, tayyorlaymiz va oʻrnatamiz."
+    },
+    "/vystavochnye-stendy/": {
+     "title": "Koʻrgazma stendlari — Colour Way Design",
+     "description": "Mobil, modulli va individual stendlar: loyihalash, ishlab chiqarish, grafika va montaj."
+    },
+    "/posm-i-reklamnye-stojki/": {
+     "title": "POSM va reklama stoykalari — Colour Way Design",
+     "description": "Konstruksiyani ishlab chiqamiz, 3D vizualizatsiyani kelishamiz va partiyani ishlab chiqaramiz. Coca-Cola, Mountain Dew va Doshirak bilan ishlaganmiz."
+    },
+    "/oformlenie-obektov/": {
+     "title": "Obyektni 0 dan 100 gacha topshirish — Colour Way Design",
+     "description": "Lavhalar, fasad va vitrinalar, ichki navigatsiya, POSM, stendlar va mebel — bitta uslubda, bitta menejer bilan."
+    },
+    "/shirokoformatnaya-pechat/": {
+     "title": "Keng formatli bosma va transportni brendlash — Colour Way Design",
+     "description": "Bannerlar, plyonka, interyer bosmasi va avtomobillarni brendlash. Maket tayyorlaymiz, bosamiz va oʻrnatamiz."
+    },
+    "/uf-pechat/": {
+     "title": "UV bosma va suvenir mahsulotlari — Colour Way Design",
+     "description": "Mukofotlar, tablichkalar va brendlangan buyumlar — maketdan adadgacha."
+    },
+    "/poligrafiya/": {
+     "title": "Toshkentda poligrafiya — Colour Way Design",
+     "description": "Vizitkalar, bukletlar, kataloglar, kalendarlar, papkalar, stikerlar va menyular — maketdan adadgacha."
+    },
+    "/tablichki-i-navigaciya/": {
+     "title": "Buyurtma asosida tablichkalar va navigatsiya — Colour Way Design",
+     "description": "Ofis va eshik tablichkalari, piktogrammalar, manzil belgilari, osma peshlavhalar va koʻcha koʻrsatkichlari — brend uslubida va interyeringizga mos."
+    }
+   },
+   "heroAlt": "Kechasi fasaddagi Bovard yorugʻlik lavhasi — Colour Way ishi"
+  },
+  "en": {
+   "pages": {
+    "/": {
+     "title": "Colour Way Design — signage, furniture, POSM and printing in Tashkent",
+     "description": "Full-cycle advertising production in Tashkent for over 12 years: illuminated signs and channel letters, furniture and retail fixtures, POSM, printing and turnkey fit-outs. In-house production, 3D visualisation, installation."
+    },
+    "/raboty/": {
+     "title": "Work — Colour Way Design",
+     "description": "Façades, retail points, offices and vehicles. Open a project to take a closer look and order something similar."
+    },
+    "/o-nas/": {
+     "title": "About Colour Way Design — advertising production in Tashkent",
+     "description": "An advertising production company from Tashkent. Since 2015 we have been making signs, structures and fit-outs that change how the city looks and help brands stand out."
+    },
+    "/zakaz/": {
+     "title": "Online quote and mockup — Colour Way Design",
+     "description": "Choose a product, set the size and sketch a mockup. You see an estimate straight away; a manager confirms materials and the exact price after your request."
+    },
+    "/zhaloby/": {
+     "title": "Complaints and suggestions — Colour Way Design",
+     "description": "Tell us if something went wrong or if you have an idea how we could do better. You can write anonymously."
+    },
+    "/privacy/": {
+     "title": "Privacy policy — Colour Way Design",
+     "description": "Full-cycle advertising production in Tashkent for over 12 years: illuminated signs and channel letters, furniture and retail fixtures, POSM, printing and turnkey fit-outs. In-house production, 3D visualisation, installation."
+    },
+    "/vyveski-i-obemnye-bukvy/": {
+     "title": "Signs and channel letters in Tashkent — Colour Way Design",
+     "description": "We develop a design concept for your façade, show a 3D visualisation, manufacture in our own production and install."
+    },
+    "/mebel-i-torgovoe-oborudovanie/": {
+     "title": "Furniture for business and retail fixtures — Colour Way Design",
+     "description": "Reception desks, soft seating, shelving and display cases for offices, clinics, shops and showrooms — in your brand colours."
+    },
+    "/kryshnye-konstrukcii/": {
+     "title": "Rooftop structures, turnkey — Colour Way Design",
+     "description": "Pre-design survey, engineering, production and installation of rooftop installations with night lighting."
+    },
+    "/stely-i-pilony/": {
+     "title": "Custom pylons and steles — Colour Way Design",
+     "description": "We design a pylon for your site and brand, show it in 3D, manufacture and install it."
+    },
+    "/vystavochnye-stendy/": {
+     "title": "Exhibition stands — Colour Way Design",
+     "description": "Mobile, modular and custom stands: design, production, graphics and installation."
+    },
+    "/posm-i-reklamnye-stojki/": {
+     "title": "POSM and display stands — Colour Way Design",
+     "description": "We engineer the structure, approve a 3D visualisation and produce the run. We have worked with Coca-Cola, Mountain Dew and Doshirak."
+    },
+    "/oformlenie-obektov/": {
+     "title": "Turnkey fit-outs — Colour Way Design",
+     "description": "Signs, façades and windows, interior wayfinding, POSM, stands and furniture — in one style, with one manager."
+    },
+    "/shirokoformatnaya-pechat/": {
+     "title": "Large-format printing and vehicle branding — Colour Way Design",
+     "description": "Banners, film, interior printing and vehicle branding. We prepare the layout, print and install."
+    },
+    "/uf-pechat/": {
+     "title": "UV printing and promotional items — Colour Way Design",
+     "description": "Awards, plates and branded items — from layout to print run."
+    },
+    "/poligrafiya/": {
+     "title": "Commercial printing in Tashkent — Colour Way Design",
+     "description": "Business cards, booklets, catalogues, calendars, folders, stickers and menus — from layout to print run."
+    },
+    "/tablichki-i-navigaciya/": {
+     "title": "Custom plates and wayfinding — Colour Way Design",
+     "description": "Office and door plates, pictograms, address signs, hanging signs and street signposts — in your brand style and made for your space."
+    }
+   },
+   "heroAlt": "Illuminated Bovard sign on a façade at night — made by Colour Way"
+  }
+ },
+ "services": [
+  {
+   "id": "vyveski",
+   "path": "/vyveski-i-obemnye-bukvy/"
+  },
+  {
+   "id": "mebel",
+   "path": "/mebel-i-torgovoe-oborudovanie/"
+  },
+  {
+   "id": "kryshnye",
+   "path": "/kryshnye-konstrukcii/"
+  },
+  {
+   "id": "stely",
+   "path": "/stely-i-pilony/"
+  },
+  {
+   "id": "stendy",
+   "path": "/vystavochnye-stendy/"
+  },
+  {
+   "id": "posm",
+   "path": "/posm-i-reklamnye-stojki/"
+  },
+  {
+   "id": "oform",
+   "path": "/oformlenie-obektov/"
+  },
+  {
+   "id": "pechat",
+   "path": "/shirokoformatnaya-pechat/"
+  },
+  {
+   "id": "uf",
+   "path": "/uf-pechat/"
+  },
+  {
+   "id": "poligrafiya",
+   "path": "/poligrafiya/"
+  },
+  {
+   "id": "tablichki",
+   "path": "/tablichki-i-navigaciya/"
+  }
+ ]
+}
