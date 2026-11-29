@@ -50,6 +50,8 @@ npm run deploy
 ```
 Keyin Cloudflare panelida Worker `colourway-site` → **Settings → Domains & Routes** → `colourway.uz` ni ulang.
 
+**GitHub orqali avtomatik deploy (Workers Builds):** Build command — `npm run build`, Deploy command — `npx wrangler deploy`. `npm run build` OpenNext build'ni bajaradi (Next.js'ning o'zini `npm run build:next` yig'adi). Token va chat ID: Worker → **Settings → Variables and Secrets**.
+
 Ixtiyoriy kalitlar: `TELEGRAM_FEEDBACK_CHAT_ID` (shikoyatlar alohida chatga), `TELEGRAM_WEBHOOK_SECRET` ("Ishga olish / Yopish" tugmalari).
 
 **CRM:** ariza va buyurtmalar Telegram'dan keyin eski saytdagidek **crmline** ga ham yuboriladi (manzil `lib/leads.mjs` da). Almashtirish yoki o'chirish uchun `CRMLINE_FORM_SLUG` kaliti: bo'sh qiymat (`""`) o'chiradi. Natija terminalda / Cloudflare loglarida `[crm] crmline: отправлено` ko'rinishida chiqadi.
