@@ -57,7 +57,7 @@ export function LegacyPage({slug}: {slug?: string[]}) {
   return <div id="cw-app" style={{display: 'contents'}} suppressHydrationWarning dangerouslySetInnerHTML={{__html: BODY}} />;
 }
 
-const FAVICON = "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%239b1423%22/%3E%3Ccircle cx=%2216%22 cy=%2214%22 r=%228%22 fill=%22none%22 stroke=%22%23fab900%22 stroke-width=%223%22/%3E%3Cpath d=%22M13 23h6v4h-6z%22 fill=%22%23fab900%22/%3E%3C/svg%3E";
+const FAVICON = {url: '/favicon.svg', type: 'image/svg+xml'};
 
 const LD_JSON = {
   '@context': 'https://schema.org', '@type': 'LocalBusiness', '@id': `${ORIGIN}/#org`, name: 'Colour Way Design', url: `${ORIGIN}/`,
