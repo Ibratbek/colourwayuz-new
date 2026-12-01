@@ -82,6 +82,9 @@ export function Shell({lang, children}: {lang: Lang; children: React.ReactNode})
         <script dangerouslySetInnerHTML={{__html: "document.documentElement.classList.add('js');setTimeout(()=>document.documentElement.classList.add('i18n'),2500)"}} />
         {/* eslint-disable-next-line @next/next/no-sync-scripts -- согласие и dataLayer должны быть готовы до загрузки страницы */}
         <script src="/tracking.js" />
+        {/* Google Ads (gtag.js): после tracking.js, чтобы consent default попал в dataLayer раньше config */}
+        <script async src="https://www.googletagmanager.com/gtag/js?id=AW-11559160845" />
+        <script dangerouslySetInnerHTML={{__html: "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-11559160845');"}} />
       </head>
       <body data-page="home" suppressHydrationWarning>{children}</body>
     </html>
