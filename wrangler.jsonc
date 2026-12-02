@@ -4,12 +4,15 @@
 // Необязательно: TELEGRAM_FEEDBACK_CHAT_ID, TELEGRAM_WEBHOOK_SECRET, CRMLINE_FORM_SLUG ("" — выключить crmline)
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "colourway-site",
+  "name": "colourwayuz-new",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-11-01",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": {"directory": ".open-next/assets", "binding": "ASSETS"},
-  "observability": {"enabled": true}
+  "observability": {
+    "logs": {"enabled": true, "head_sampling_rate": 1, "invocation_logs": true, "persist": true},
+    "traces": {"enabled": false, "head_sampling_rate": 1, "persist": true}
+  }
   // Необязательно: общий антиспам и защита от повторов для всех копий Worker
   // ,"kv_namespaces": [{"binding": "LEADS_KV", "id": "<id из npx wrangler kv namespace create LEADS_KV>"}]
 }
