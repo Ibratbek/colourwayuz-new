@@ -1,6 +1,6 @@
 // Секреты не храните в этом файле — задайте их командами:
 //   npx wrangler secret put TELEGRAM_BOT_TOKEN
-//   npx wrangler secret put TELEGRAM_CHAT_ID
+// TELEGRAM_CHAT_ID не секрет и задан ниже в "vars".
 // Необязательно: TELEGRAM_FEEDBACK_CHAT_ID, TELEGRAM_WEBHOOK_SECRET, CRMLINE_FORM_SLUG ("" — выключить crmline)
 {
   "$schema": "node_modules/wrangler/config-schema.json",
@@ -9,6 +9,7 @@
   "compatibility_date": "2026-11-01",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": {"directory": ".open-next/assets", "binding": "ASSETS"},
+  "vars": {"TELEGRAM_CHAT_ID": "-1002954074431"},
   "observability": {
     "logs": {"enabled": true, "head_sampling_rate": 1, "invocation_logs": true, "persist": true},
     "traces": {"enabled": false, "head_sampling_rate": 1, "persist": true}
