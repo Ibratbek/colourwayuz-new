@@ -81,7 +81,7 @@ window.CW = (() => {
     const a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
     const h = a.getAttribute('href') || '', where = a.dataset.loc || (a.closest('[data-loc]') || {}).dataset?.loc || 'page';
     if (h.startsWith('tel:')) { push({event:'click_phone', link_location:where}); gtag('event','conversion',{send_to:'AW-11559160845/b1IMCIOaiMMdEI2Y64cr'}); }
-    else if (/^https?:\/\/t\.me\//.test(h)) push({event:'click_telegram', link_location:where});
+    else if (/^https?:\/\/t\.me\//.test(h)) { push({event:'click_telegram', link_location:where}); gtag('event','conversion',{send_to:'AW-11559160845/1CC7CJCWmccdEI2Y64cr'}); }
     else if (/yandex\.[a-z]+\/maps|google\.[a-z.]+\/maps/.test(h)) push({event:'click_map', link_location:where});
   });
 
