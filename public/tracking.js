@@ -3,6 +3,7 @@
    для enhanced conversions передаётся только SHA-256 хэш телефона и только при согласии ad_user_data. */
 window.CW_CONFIG = Object.assign({
   gtmId: '',                 // 'GTM-XXXXXXX' — указать перед запуском
+  metaPixelId: '2938191806380035', // Meta Pixel «NEW PIXEL» (colourway_uzb); '' — выключить
   leadEndpoint: '/api/leads/',// сервер должен вернуть {ok:true, lead_id}
   feedbackEndpoint: '/api/feedback/', // жалобы и предложения; сервер должен вернуть {ok:true, id}. Это не заявка и не конверсия
   orderEndpoint: '/api/custom-orders/', // конструктор заказа; сервер должен вернуть {ok:true, id}
@@ -32,8 +33,17 @@ window.CW = (() => {
   gtag('consent','default',{ ad_storage:d, analytics_storage:d, ad_user_data:d, ad_personalization:d, wait_for_update:500 });
   if (consent) gtag('consent','update', consentState(consent.v));
   function consentState(v){ const g = v === 'all' ? 'granted' : 'denied'; return { ad_storage:g, analytics_storage:g, ad_user_data:g, ad_personalization:g }; }
-  function setConsent(v){ store.set('cw_consent',{v, t:Date.now()}); gtag('consent','update', consentState(v)); push({event:'consent_update', consent:v}); }
+  function setConsent(v){ store.set('cw_consent',{v, t:Date.now()}); gtag('consent','update', consentState(v)); meta('consent', v === 'all' ? 'grant' : 'revoke'); push({event:'consent_update', consent:v}); }
   function hasAdsConsent(){ const c = store.get('cw_consent'); return c ? c.v === 'all' : d === 'granted'; }
+
+  /* ---------- Meta Pixel ---------- */
+  if (/^\d{5,20}$/.test(C.metaPixelId)) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    if (consent && consent.v !== 'all') fbq('consent','revoke'); // посетитель выбрал «Только необходимые»
+    fbq('init', C.metaPixelId);
+    fbq('track','PageView');
+  }
+  function meta(...args){ if (window.fbq) window.fbq(...args); }
 
   /* ---------- GTM ---------- */
   if (C.gtmId && /^GTM-[A-Z0-9]+$/.test(C.gtmId)) {
@@ -80,8 +90,8 @@ window.CW = (() => {
   document.addEventListener('click', e => {
     const a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
     const h = a.getAttribute('href') || '', where = a.dataset.loc || (a.closest('[data-loc]') || {}).dataset?.loc || 'page';
-    if (h.startsWith('tel:')) { push({event:'click_phone', link_location:where}); gtag('event','conversion',{send_to:'AW-11559160845/b1IMCIOaiMMdEI2Y64cr'}); }
-    else if (/^https?:\/\/t\.me\//.test(h)) { push({event:'click_telegram', link_location:where}); gtag('event','conversion',{send_to:'AW-11559160845/1CC7CJCWmccdEI2Y64cr'}); }
+    if (h.startsWith('tel:')) { push({event:'click_phone', link_location:where}); meta('track','Contact'); gtag('event','conversion',{send_to:'AW-11559160845/b1IMCIOaiMMdEI2Y64cr'}); }
+    else if (/^https?:\/\/t\.me\//.test(h)) { push({event:'click_telegram', link_location:where}); meta('track','Contact'); gtag('event','conversion',{send_to:'AW-11559160845/1CC7CJCWmccdEI2Y64cr'}); }
     else if (/yandex\.[a-z]+\/maps|google\.[a-z.]+\/maps/.test(h)) push({event:'click_map', link_location:where});
   });
 
@@ -110,6 +120,7 @@ window.CW = (() => {
     if (value > 0) { ev.value = Math.round(value); ev.currency = currency || 'UZS'; } // предварительная сумма заказа из конструктора, без персональных данных
     if (hasAdsConsent() && phone) { const h = await sha256(normPhone(phone)); if (h) ev.user_data = { sha256_phone_number: h }; }
     push(ev);
+    meta('track','Lead', ev.value ? { value: ev.value, currency: ev.currency } : {}, { eventID: lead_id });
     gtag('event','conversion',{send_to:'AW-11559160845/dDjbCLmP_L8bEI2Y64cr', transaction_id: lead_id});
     return true;
   }
